@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 60% Soft canvas and clean surfaces -->
+    <color name="bg_canvas">#F8FAFC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_m3">#F9F9FF</color>
+    <color name="surface_container_low">#F0F3FF</color>
+    <color name="surface_container">#E7EEFF</color>
+    <color name="surface_container_high">#DEE8FF</color>
+
+    <!-- 30% Medical teal -->
+    <color name="brand_teal">#0F766E</color>
+    <color name="brand_teal_dark">#005C55</color>
+    <color name="brand_teal_light">#A3FAEF</color>
+    <color name="brand_teal_fixed">#9CF2E8</color>
+
+    <!-- 10% Warm amber -->
+    <color name="accent_amber">#F59E0B</color>
+    <color name="accent_amber_dark">#734700</color>
+    <color name="accent_amber_container">#FFE6CC</color>
+
+    <!-- Supporting neutrals -->
+    <color name="text_primary">#1E293B</color>
+    <color name="on_surface_deep">#111C2D</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="border_slate">#E2E8F0</color>
+
+    <!-- Error states -->
+    <color name="error_red">#EF4444</color>
+    <color name="error_m3">#BA1A1A</color>
+    <color name="error_container">#FFDAD6</color>
+
+    <!-- Status badges -->
+    <color name="badge_upcoming_bg">#FEF3C7</color>
+    <color name="badge_upcoming_text">#B45309</color>
+    <color name="badge_completed_bg">#CCFBF1</color>
+    <color name="badge_completed_text">#0F766E</color>
+    <color name="badge_cancelled_bg">#F1F5F9</color>
+    <color name="badge_cancelled_text">#64748B</color>
+
+    <!-- Utility -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="teal_scrim">#1A0F766E</color>
+</resources>

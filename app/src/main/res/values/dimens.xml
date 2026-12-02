@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 8dp baseline grid -->
+    <dimen name="screen_margin">16dp</dimen>
+    <dimen name="gutter">16dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_lg">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+
+    <!-- Shapes -->
+    <dimen name="corner_card">16dp</dimen>
+    <dimen name="corner_input">12dp</dimen>
+    <dimen name="corner_button">12dp</dimen>
+    <dimen name="stroke_card">1dp</dimen>
+    <dimen name="stroke_focus">2dp</dimen>
+
+    <!-- Touch targets -->
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+
+    <!-- Components -->
+    <dimen name="avatar_lg">64dp</dimen>
+    <dimen name="avatar_md">48dp</dimen>
+    <dimen name="avatar_sm">40dp</dimen>
+    <dimen name="icon_sm">18dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">28dp</dimen>
+    <dimen name="date_chip_width">60dp</dimen>
+    <dimen name="date_chip_height">74dp</dimen>
+    <dimen name="doctor_card_width">264dp</dimen>
+    <dimen name="progress_height">8dp</dimen>
+</resources>
