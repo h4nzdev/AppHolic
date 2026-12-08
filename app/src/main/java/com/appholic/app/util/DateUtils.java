@@ -47,6 +47,10 @@ public final class DateUtils {
         return format(timeMillis, "EEE, d MMM yyyy");
     }
 
+    public static String formatDateTime(long timeMillis) {
+        return format(timeMillis, "EEE, d MMM · hh:mm a");
+    }
+
     public static String formatDayLabel(long timeMillis) {
         return format(timeMillis, "EEE");
     }

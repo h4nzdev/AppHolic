@@ -64,6 +64,7 @@
             android:textAppearance="@style/TextAppearance.AppHolic.DisplayLg" />
 
         <TextView
+            android:id="@+id/tvLoginSubcopy"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
@@ -117,14 +118,6 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:text="@string/action_sign_in" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnDemoLogin"
-            style="@style/Widget.AppHolic.Button.Tertiary"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/action_demo_login" />
 
         <LinearLayout
             android:layout_width="match_parent"

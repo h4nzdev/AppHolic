@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.AppHolic.Card.Level1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_md">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvDocTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppHolic.TitleMd"
+                tools:text="Complete Blood Count (CBC)" />
+
+            <TextView
+                android:id="@+id/tvDocCategory"
+                style="@style/Widget.AppHolic.StatusChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_chip_completed"
+                android:textColor="@color/badge_completed_text"
+                tools:text="Lab Result" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDocDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="@style/TextAppearance.AppHolic.BodySm"
+            tools:text="Added Tue, 8 Dec · 03:45 PM" />
+
+        <TextView
+            android:id="@+id/tvDocFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="@style/TextAppearance.AppHolic.LabelMd"
+            android:textColor="@color/brand_teal"
+            android:visibility="gone"
+            tools:text="File: cbc_report.pdf"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tvDocNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textAppearance="@style/TextAppearance.AppHolic.BodyMd"
+            android:textColor="@color/text_primary"
+            android:visibility="gone"
+            tools:text="Normal range across all counts."
+            tools:visibility="visible" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

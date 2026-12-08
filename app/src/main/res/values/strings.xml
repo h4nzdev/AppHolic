@@ -18,7 +18,9 @@
     <string name="action_demo_login">Try demo patient login</string>
     <string name="login_no_account">New to AppHolic?</string>
     <string name="action_register">Create an account</string>
-    <string name="login_secure_note">Mockup prototype — no data leaves this device.</string>
+    <string name="login_secure_note">Local JSON storage · Clinic test login: clinic@appholic.com / clinic1234</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_email_exists">An account with this email already exists</string>
     <string name="register_headline">Create your account</string>
     <string name="register_subcopy">A calmer way to book and keep track of your outpatient care.</string>
     <string name="hint_full_name">Full name</string>
@@ -142,4 +144,131 @@
     <string name="preference_updated">Preference updated</string>
     <string name="profile_version">AppHolic · Mockup prototype v1.0</string>
     <string name="section_account">Your details</string>
+
+    <!-- Clinic Portal -->
+    <string name="role_patient">Patient</string>
+    <string name="role_clinic">Clinic Staff</string>
+    <string name="login_clinic_subcopy">Sign in to manage today\'s patient queue, appointment slots, and follow-up plans.</string>
+    <string name="action_demo_clinic_login">Try demo clinic login</string>
+    <string name="clinic_portal_badge">CLINIC PORTAL</string>
+    <string name="clinic_nav_queue">Queue</string>
+    <string name="clinic_nav_schedule">Schedule</string>
+    <string name="clinic_nav_patients">Patients</string>
+    <string name="clinic_nav_settings">Clinic</string>
+    <string name="clinic_kpi_today">Today</string>
+    <string name="clinic_kpi_checked_in">Checked In</string>
+    <string name="clinic_kpi_completed">Completed</string>
+    <string name="clinic_section_queue">Today\'s patient queue</string>
+    <string name="clinic_queue_empty">No visits scheduled for today yet.</string>
+    <string name="status_checked_in">Checked In</string>
+    <string name="action_check_in">Check In</string>
+    <string name="action_complete_visit">Complete Visit</string>
+    <string name="action_manage_slots">Set Date &amp; Times</string>
+    <string name="clinic_availability_title">Set Date &amp; Available Times</string>
+    <string name="clinic_action_change_date">Change Date</string>
+    <string name="clinic_action_add_time">+ Add Time</string>
+    <string name="clinic_slots_helper">Selected (teal) times are open for patient booking. Tap to toggle or add a custom time.</string>
+    <string name="clinic_checked_in_snackbar">%1$s checked in.</string>
+    <string name="clinic_complete_title">Complete Visit</string>
+    <string name="clinic_complete_notes_hint">Consultation notes (optional)</string>
+    <string name="clinic_recommend_follow_up">Recommend follow-up visit</string>
+    <string name="clinic_follow_up_reason_hint">Follow-up reason (e.g. 2-week blood pressure check)</string>
+    <string name="clinic_visit_completed_snackbar">Visit completed for %1$s.</string>
+    <string name="clinic_schedule_title">Clinic Schedule</string>
+    <string name="clinic_schedule_subtitle">Select a date to view visits or manage available slots.</string>
+    <string name="filter_checked_in">Checked In</string>
+    <string name="clinic_slots_title">Manage Slots · %1$s</string>
+    <string name="clinic_slots_subtitle">Uncheck a time slot to block it from patient bookings.</string>
+    <string name="clinic_slots_updated">Time slot availability updated.</string>
+    <string name="clinic_patients_title">Patients</string>
+    <string name="clinic_patients_subtitle">Search patients, view visit history, or recommend follow-ups.</string>
+    <string name="clinic_patients_search_hint">Search by patient name or ID</string>
+    <string name="clinic_patients_empty">No patients match your search.</string>
+    <string name="clinic_patient_visits_count">%1$d visits · %2$s</string>
+    <string name="clinic_patient_summary_title">%1$s (%2$s)</string>
+    <string name="clinic_action_recommend_follow_up">Recommend Follow-Up</string>
+    <string name="clinic_follow_up_added_snackbar">Follow-up recommended for %1$s.</string>
+    <string name="clinic_settings_title">Clinic Settings</string>
+    <string name="clinic_settings_subtitle">Operations and notification defaults.</string>
+    <string name="clinic_section_operations">Clinic operations</string>
+    <string name="clinic_switch_reminders">Auto-send 24h reminders</string>
+    <string name="clinic_switch_reminders_desc">Notify patients a day before their appointment.</string>
+    <string name="clinic_switch_same_day">Accept same-day bookings</string>
+    <string name="clinic_switch_same_day_desc">Allow patients to book open slots for today.</string>
+    <string name="clinic_switch_reschedule">Allow patient rescheduling</string>
+    <string name="clinic_switch_reschedule_desc">Let patients move visits without calling the desk.</string>
+    <string name="action_switch_to_patient">Switch to Patient View</string>
+
+    <!-- Check-In, Push Notifications & Booking Timeline -->
+    <string name="notif_checked_in_title">Checked In — Ready for Visit</string>
+    <string name="notif_checked_in_body">Checked in with %1$s at %2$s (%3$s).</string>
+    <string name="notif_completed_title">Visit Completed</string>
+    <string name="notif_completed_body">Your visit with %1$s was completed on %2$s.</string>
+    <string name="timeline_title">Booking Timeline</string>
+    <string name="timeline_step_booked">Appointment Booked</string>
+    <string name="timeline_step_checked_in">Checked In at Clinic</string>
+    <string name="timeline_step_completed">Visit Completed</string>
+    <string name="timeline_step_cancelled">Appointment Cancelled</string>
+    <string name="timeline_pending_check_in">Pending check-in</string>
+    <string name="timeline_pending_visit">Scheduled for %1$s at %2$s</string>
+    <string name="checked_in_at_label">Checked in: %1$s</string>
+    <string name="patient_checked_in_snackbar">Checked in at %1$s</string>
+
+    <!-- Reschedule Confirmation Flow -->
+    <string name="reschedule_request_title">Reschedule Requested</string>
+    <string name="reschedule_request_body">Your request to move %1$s to %2$s at %3$s has been sent to the clinic. Your schedule will update once the clinic confirms.</string>
+    <string name="status_reschedule_pending">Reschedule Pending</string>
+    <string name="patient_reschedule_pending_label">Reschedule requested: %1$s at %2$s (awaiting clinic confirmation)</string>
+    <string name="clinic_reschedule_request_label">Requested new slot: %1$s at %2$s</string>
+    <string name="action_approve_reschedule">Approve</string>
+    <string name="action_decline_reschedule">Decline</string>
+    <string name="clinic_reschedule_approved_snackbar">Reschedule confirmed for %1$s.</string>
+    <string name="clinic_reschedule_declined_snackbar">Reschedule request declined.</string>
+    <string name="notif_reschedule_approved_title">Reschedule Confirmed</string>
+    <string name="notif_reschedule_approved_body">Your visit with %1$s is now confirmed for %2$s at %3$s.</string>
+    <string name="notif_reschedule_declined_title">Reschedule Declined</string>
+    <string name="notif_reschedule_declined_body">Your visit with %1$s remains on %2$s at %3$s.</string>
+
+    <!-- Scheduled Appointment Reminders -->
+    <string name="notif_reminder_title">Upcoming Appointment Reminder</string>
+    <string name="notif_reminder_body">Reminder (%1$s): %2$s at %3$s — %4$s at %5$s.</string>
+    <string name="action_test_reminder">Test Reminder</string>
+    <string name="test_reminder_sent">Reminder notification sent.</string>
+
+    <!-- Complete Visit & Receipt -->
+    <string name="complete_visit_screen_title">Complete Visit &amp; Receipt</string>
+    <string name="section_clinical_summary">Clinical summary</string>
+    <string name="hint_diagnosis">Diagnosis / assessment</string>
+    <string name="hint_prescription">Prescription / treatment</string>
+    <string name="section_billing_receipt">Billing &amp; receipt</string>
+    <string name="hint_consultation_fee">Consultation fee (PHP)</string>
+    <string name="hint_medication_fee">Medication / lab fee (PHP)</string>
+    <string name="label_payment_method">Payment method</string>
+    <string name="payment_cash">Cash</string>
+    <string name="payment_card">Card</string>
+    <string name="payment_insurance">Insurance</string>
+    <string name="label_total_amount">Total amount</string>
+    <string name="action_complete_and_send_receipt">Complete Visit &amp; Send Receipt</string>
+    <string name="error_diagnosis_required">Enter a diagnosis or visit assessment</string>
+    <string name="action_view_receipt">View &amp; Download Receipt</string>
+    <string name="action_download_receipt_pdf">Download Receipt (PDF)</string>
+    <string name="receipt_dialog_title">Visit Receipt · %1$s</string>
+    <string name="receipt_downloaded_msg">Receipt saved to Downloads: %1$s</string>
+    <string name="receipt_download_failed">Could not save receipt PDF.</string>
+    <string name="notif_completed_receipt_body">Your visit with %1$s is complete. Receipt %2$s (PHP %3$s) is ready to download.</string>
+
+    <!-- Patient Digital Health Card & Clinic QR Scanner -->
+    <string name="action_view_digital_card">View Digital Health Card</string>
+    <string name="patient_card_title">Digital Health Card</string>
+    <string name="patient_card_subtitle">Tap the card to flip between your Patient ID and Clinic QR code.</string>
+    <string name="action_flip_to_back">Show Back</string>
+    <string name="action_flip_to_front">Show Front</string>
+    <string name="action_download_card_pdf">Download Printable Card (PDF)</string>
+    <string name="card_downloaded_msg">Printable card saved to Downloads: %1$s</string>
+    <string name="card_download_failed">Could not save printable card PDF.</string>
+    <string name="action_scan_patient_qr">Scan Patient QR</string>
+    <string name="qr_scan_prompt">Align the patient\'s AppHolic QR card inside the frame</string>
+    <string name="qr_patient_added">%1$s (%2$s) added to clinic patient list.</string>
+    <string name="qr_patient_exists">%1$s (%2$s) is already in your patient list.</string>
+    <string name="qr_invalid_code">Invalid QR code. Please scan an AppHolic Patient Card.</string>
 </resources>

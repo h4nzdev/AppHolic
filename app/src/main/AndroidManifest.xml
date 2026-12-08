@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
     <application
+        android:name=".AppHolicApplication"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -12,9 +17,85 @@
         android:theme="@style/Theme.AppHolic">
 
         <activity
+            android:name=".ui.dashboard.NotificationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.profile.EditProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.profile.PatientCardActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.appointments.AppointmentDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.appointments.ReceiptActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.booking.BookingAuthActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".ui.booking.BookAppointmentActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.clinic.ClinicNotificationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.clinic.ManageDoctorsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.clinic.AddDoctorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.clinic.AddDocumentActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.clinic.EditClinicProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.clinic.AddFollowUpActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.clinic.PatientDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.clinic.PatientDocumentsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.clinic.CompleteVisitActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.clinic.ClinicAvailabilityActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.clinic.ClinicMainActivity"
+            android:exported="false" />
 
         <activity
             android:name=".ui.main.MainActivity"
@@ -34,6 +115,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <receiver
+            android:name=".util.AppointmentReminderReceiver"
+            android:exported="false" />
     </application>
 
 </manifest>

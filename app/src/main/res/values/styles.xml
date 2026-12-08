@@ -2,6 +2,8 @@
 <resources>
 
     <!-- ============ Typography: Plus Jakarta Sans for structure ============ -->
+    <style name="TextAppearance.AppHolic" parent="TextAppearance.Material3.BodyMedium" />
+
     <style name="TextAppearance.AppHolic.DisplayLg">
         <item name="android:fontFamily">@font/plus_jakarta_sans</item>
         <item name="android:textFontWeight">700</item>
@@ -96,6 +98,8 @@
     </style>
 
     <!-- ============ Shapes ============ -->
+    <style name="ShapeAppearance.AppHolic" parent="" />
+
     <style name="ShapeAppearance.AppHolic.Card">
         <item name="cornerFamily">rounded</item>
         <item name="cornerSize">16dp</item>
@@ -119,14 +123,14 @@
     <!-- ============ Cards ============ -->
     <style name="Widget.AppHolic.Card.Level1" parent="Widget.Material3.CardView.Filled">
         <item name="cardBackgroundColor">@color/surface_card</item>
-        <item name="cardCornerRadius">@dimen/corner_card</item>
+        <item name="cardCornerRadius">18dp</item>
         <item name="strokeColor">@color/border_slate</item>
-        <item name="strokeWidth">@dimen/stroke_card</item>
-        <item name="cardElevation">1dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">2dp</item>
     </style>
 
     <style name="Widget.AppHolic.Card.Level2" parent="Widget.AppHolic.Card.Level1">
-        <item name="cardElevation">4dp</item>
+        <item name="cardElevation">5dp</item>
     </style>
 
     <!-- ============ Buttons ============ -->
@@ -138,7 +142,8 @@
         <item name="android:textAppearance">@style/TextAppearance.AppHolic.LabelLg</item>
         <item name="android:textColor">@color/white</item>
         <item name="backgroundTint">@color/brand_teal</item>
-        <item name="cornerRadius">@dimen/corner_button</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="elevation">2dp</item>
         <item name="rippleColor">@color/brand_teal_light</item>
     </style>
 
@@ -148,11 +153,11 @@
         <item name="android:insetBottom">0dp</item>
         <item name="android:textAllCaps">false</item>
         <item name="android:textAppearance">@style/TextAppearance.AppHolic.LabelLg</item>
-        <item name="android:textColor">@color/brand_teal</item>
-        <item name="backgroundTint">@color/transparent</item>
-        <item name="strokeColor">@color/brand_teal</item>
-        <item name="strokeWidth">1.5dp</item>
-        <item name="cornerRadius">@dimen/corner_button</item>
+        <item name="android:textColor">@color/brand_teal_dark</item>
+        <item name="backgroundTint">@color/brand_teal_surface</item>
+        <item name="strokeColor">@color/brand_teal_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">14dp</item>
         <item name="rippleColor">@color/brand_teal_light</item>
     </style>
 
@@ -205,7 +210,7 @@
         <item name="rippleColor">@color/brand_teal_light</item>
     </style>
 
-    <style name="Widget.AppHolic.StatusChip">
+    <style name="Widget.AppHolic.StatusChip" parent="">
         <item name="android:textAppearance">@style/TextAppearance.AppHolic.LabelSm</item>
         <item name="android:paddingStart">8dp</item>
         <item name="android:paddingEnd">8dp</item>
@@ -232,7 +237,7 @@
 
     <!-- ============ Navigation ============ -->
     <style name="Widget.AppHolic.BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
-        <item name="android:color">@color/brand_teal_light</item>
+        <item name="android:color">@color/brand_teal_surface</item>
     </style>
 
     <style name="Widget.AppHolic.Toolbar" parent="Widget.Material3.Toolbar">

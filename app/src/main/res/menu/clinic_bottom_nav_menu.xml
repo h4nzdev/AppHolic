@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/clinic_nav_queue"
+        android:icon="@drawable/ic_clock"
+        android:title="@string/clinic_nav_queue" />
+    <item
+        android:id="@+id/clinic_nav_schedule"
+        android:icon="@drawable/ic_calendar"
+        android:title="@string/clinic_nav_schedule" />
+    <item
+        android:id="@+id/clinic_nav_doctors"
+        android:icon="@drawable/ic_stethoscope"
+        android:title="Doctors" />
+    <item
+        android:id="@+id/clinic_nav_patients"
+        android:icon="@drawable/ic_person"
+        android:title="@string/clinic_nav_patients" />
+    <item
+        android:id="@+id/clinic_nav_settings"
+        android:icon="@drawable/ic_clinic_building"
+        android:title="@string/clinic_nav_settings" />
+</menu>

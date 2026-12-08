@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="top"
+    android:minHeight="58dp"
+    android:orientation="horizontal"
+    android:paddingTop="2dp"
+    android:paddingBottom="2dp">
+
+    <!-- Left Short Date -->
+    <TextView
+        android:id="@+id/tvTimelineDate"
+        android:layout_width="48dp"
+        android:layout_height="wrap_content"
+        android:paddingTop="4dp"
+        android:textAppearance="@style/TextAppearance.AppHolic.BodySm"
+        android:textColor="@color/text_secondary"
+        tools:text="Today" />
+
+    <!-- Vertical Timeline Connector & Dot -->
+    <LinearLayout
+        android:layout_width="20dp"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/viewLineTop"
+            android:layout_width="1.5dp"
+            android:layout_height="7dp"
+            android:background="#CBD5E1" />
+
+        <View
+            android:id="@+id/viewTimelineDot"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="@drawable/bg_timeline_dot_active" />
+
+        <View
+            android:id="@+id/viewLineBottom"
+            android:layout_width="1.5dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:minHeight="32dp"
+            android:background="#CBD5E1" />
+    </LinearLayout>
+
+    <!-- Middle Visit Title & Doctor Subtitle -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingTop="2dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvTimelineTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.AppHolic.LabelLg"
+            tools:text="General consultation" />
+
+        <TextView
+            android:id="@+id/tvTimelineSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.AppHolic.BodySm"
+            tools:text="Dr. Aisha Rahman · 10:30 AM" />
+    </LinearLayout>
+
+    <!-- Right Badge or PHP Amount -->
+    <TextView
+        android:id="@+id/tvTimelineRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textAppearance="@style/TextAppearance.AppHolic.LabelMd"
+        android:textColor="@color/text_primary"
+        tools:text="PHP 500" />
+</LinearLayout>

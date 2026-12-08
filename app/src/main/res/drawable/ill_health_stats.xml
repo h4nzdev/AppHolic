@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="56dp"
+    android:viewportWidth="72"
+    android:viewportHeight="56">
+
+    <!-- Soft card pill backdrop -->
+    <path
+        android:fillColor="@color/surface_container_low"
+        android:pathData="M12,6 L60,6 C65.5,6 70,10.5 70,16 L70,40 C70,45.5 65.5,50 60,50 L12,50 C6.5,50 2,45.5 2,40 L2,16 C2,10.5 6.5,6 12,6 Z" />
+
+    <!-- Mini bar chart -->
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M12,34 L18,34 L18,42 L12,42 Z" />
+    <path
+        android:fillColor="@color/brand_teal_fixed"
+        android:pathData="M23,28 L29,28 L29,42 L23,42 Z" />
+    <path
+        android:fillColor="@color/brand_teal"
+        android:pathData="M34,20 L40,20 L40,42 L34,42 Z" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M45,25 L51,25 L51,42 L45,42 Z" />
+    <path
+        android:fillColor="@color/brand_teal_dark"
+        android:pathData="M56,15 L62,15 L62,42 L56,42 Z" />
+
+    <!-- Trend line -->
+    <path
+        android:strokeColor="@color/accent_amber"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M15,28 L26,22 L37,16 L48,20 L59,11" />
+</vector>

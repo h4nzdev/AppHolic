@@ -6,18 +6,32 @@ public class Patient {
     private String fullName;
     private String email;
     private String phone;
+    private String password;
     private boolean reminder24Hours;
     private boolean reminder1Hour;
     private boolean followUpNotifications;
 
     public Patient(String id, String fullName, String email, String phone) {
+        this(id, fullName, email, phone, "");
+    }
+
+    public Patient(String id, String fullName, String email, String phone, String password) {
         this.id = id;
         this.fullName = fullName;
         this.email = email;
         this.phone = phone;
+        this.password = password == null ? "" : password;
         this.reminder24Hours = true;
         this.reminder1Hour = true;
         this.followUpNotifications = true;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password == null ? "" : password;
     }
 
     public String getId() {
@@ -26,6 +40,14 @@ public class Patient {
 
     public String getFullName() {
         return fullName;
+    }
+
+    public String getFirstName() {
+        if (fullName == null || fullName.trim().isEmpty()) {
+            return "Patient";
+        }
+        String[] parts = fullName.trim().split("\\s+");
+        return parts[0];
     }
 
     public void setFullName(String fullName) {

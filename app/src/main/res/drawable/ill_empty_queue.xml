@@ -1,0 +1,64 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="112dp"
+    android:viewportWidth="140"
+    android:viewportHeight="112">
+
+    <!-- Soft halo -->
+    <path
+        android:fillColor="@color/surface_container"
+        android:pathData="M26,62 C26,34 46,16 72,16 C100,16 118,36 116,64 C114,88 94,100 68,100 C42,100 26,84 26,62 Z" />
+
+    <!-- Clipboard body -->
+    <path
+        android:fillColor="@color/surface_card"
+        android:strokeColor="@color/brand_teal"
+        android:strokeWidth="2.2"
+        android:pathData="M46,24 L94,24 C98,24 101,27 101,31 L101,88 C101,92 98,95 94,95 L46,95 C42,95 39,92 39,88 L39,31 C39,27 42,24 46,24 Z" />
+
+    <!-- Clipboard clip -->
+    <path
+        android:fillColor="@color/brand_teal"
+        android:pathData="M58,18 L82,18 C84.2,18 86,19.8 86,22 L86,30 L54,30 L54,22 C54,19.8 55.8,18 58,18 Z" />
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M67,22 C67,20.9 67.9,20 69,20 L71,20 C72.1,20 73,20.9 73,22 C73,23.1 72.1,24 71,24 L69,24 C67.9,24 67,23.1 67,22 Z" />
+
+    <!-- Queue lines -->
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M49,42 L57,42 L57,50 L49,50 Z" />
+    <path
+        android:fillColor="@color/border_slate"
+        android:pathData="M63,44 L90,44 L90,48 L63,48 Z" />
+
+    <path
+        android:fillColor="@color/accent_amber_container"
+        android:pathData="M49,58 L57,58 L57,66 L49,66 Z" />
+    <path
+        android:fillColor="@color/border_slate"
+        android:pathData="M63,60 L86,60 L86,64 L63,64 Z" />
+
+    <path
+        android:fillColor="@color/surface_container_high"
+        android:pathData="M49,74 L57,74 L57,82 L49,82 Z" />
+    <path
+        android:fillColor="@color/border_slate"
+        android:pathData="M63,76 L82,76 L82,80 L63,80 Z" />
+
+    <!-- Calm teal check badge -->
+    <path
+        android:fillColor="@color/brand_teal"
+        android:pathData="M98,66 C106.8,66 114,73.2 114,82 C114,90.8 106.8,98 98,98 C89.2,98 82,90.8 82,82 C82,73.2 89.2,66 98,66 Z" />
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M92,82 L96,86 L104,77" />
+
+    <!-- Sparkle -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M28,34 L30,38 L34,40 L30,42 L28,46 L26,42 L22,40 L26,38 Z" />
+</vector>

@@ -5,6 +5,7 @@ import com.appholic.app.util.DateUtils;
 public class FollowUpItem {
 
     private final int id;
+    private final String patientId;
     private final String clinicName;
     private final String doctorName;
     private final String specialty;
@@ -14,7 +15,13 @@ public class FollowUpItem {
 
     public FollowUpItem(int id, String clinicName, String doctorName, String specialty,
                         long recommendedDateMillis, String reason) {
+        this(id, "", clinicName, doctorName, specialty, recommendedDateMillis, reason);
+    }
+
+    public FollowUpItem(int id, String patientId, String clinicName, String doctorName,
+                        String specialty, long recommendedDateMillis, String reason) {
         this.id = id;
+        this.patientId = patientId == null ? "" : patientId;
         this.clinicName = clinicName;
         this.doctorName = doctorName;
         this.specialty = specialty;
@@ -25,6 +32,10 @@ public class FollowUpItem {
 
     public int getId() {
         return id;
+    }
+
+    public String getPatientId() {
+        return patientId;
     }
 
     public String getClinicName() {

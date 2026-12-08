@@ -119,6 +119,16 @@
             android:textAppearance="@style/TextAppearance.AppHolic.BodySm"
             tools:text="Reason: Persistent cough follow-up" />
 
+        <TextView
+            android:id="@+id/tvCheckedInTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="@style/TextAppearance.AppHolic.LabelMd"
+            android:textColor="@color/brand_teal"
+            android:visibility="gone"
+            tools:text="Checked in: Tue, 8 Dec · 02:15 PM" />
+
         <LinearLayout
             android:id="@+id/actionsRow"
             android:layout_width="match_parent"
@@ -143,5 +153,13 @@
                 android:layout_weight="1"
                 android:text="@string/action_reschedule" />
         </LinearLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDownloadReceipt"
+            style="@style/Widget.AppHolic.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/action_view_receipt"
+            android:visibility="gone" />
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="112dp"
+    android:viewportWidth="140"
+    android:viewportHeight="112">
+
+    <!-- Soft background shape -->
+    <path
+        android:fillColor="@color/surface_container"
+        android:pathData="M24,60 C24,32 46,16 74,18 C102,20 118,40 116,66 C114,90 92,100 66,98 C40,96 24,84 24,60 Z" />
+
+    <!-- Back user silhouette -->
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M92,36 C97.5,36 102,40.5 102,46 C102,51.5 97.5,56 92,56 C86.5,56 82,51.5 82,46 C82,40.5 86.5,36 92,36 Z" />
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M74,80 C74,69 82,62 92,62 C102,62 110,69 110,80 L110,84 L74,84 Z" />
+
+    <!-- Primary patient card -->
+    <path
+        android:fillColor="@color/surface_card"
+        android:strokeColor="@color/brand_teal"
+        android:strokeWidth="2.2"
+        android:pathData="M34,34 L82,34 C86,34 89,37 89,41 L89,84 C89,88 86,91 82,91 L34,91 C30,91 27,88 27,84 L27,41 C27,37 30,34 34,34 Z" />
+
+    <!-- Avatar circle inside card -->
+    <path
+        android:fillColor="@color/brand_teal"
+        android:pathData="M58,44 C63,44 67,48 67,53 C67,58 63,62 58,62 C53,62 49,58 49,53 C49,48 53,44 58,44 Z" />
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M42,82 C42,73 49,67 58,67 C67,67 74,73 74,82 Z" />
+
+    <!-- Search magnifier badge -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M94,64 C102.8,64 110,71.2 110,80 C110,88.8 102.8,96 94,96 C85.2,96 78,88.8 78,80 C78,71.2 85.2,64 94,64 Z" />
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="2.5"
+        android:pathData="M92,72 C95.9,72 99,75.1 99,79 C99,82.9 95.9,86 92,86 C88.1,86 85,82.9 85,79 C85,75.1 88.1,72 92,72 Z" />
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M97,84 L102,89" />
+</vector>

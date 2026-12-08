@@ -1,0 +1,65 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="112dp"
+    android:viewportWidth="140"
+    android:viewportHeight="112">
+
+    <!-- Soft background blob -->
+    <path
+        android:fillColor="@color/surface_container"
+        android:pathData="M24,64 C24,34 48,14 76,16 C106,18 122,40 120,66 C118,90 96,102 68,100 C40,98 24,86 24,64 Z" />
+
+    <!-- Subtle ground shadow -->
+    <path
+        android:fillColor="@color/border_slate"
+        android:pathData="M34,97 C34,94 50,92 70,92 C90,92 106,94 106,97 C106,100 90,102 70,102 C50,102 34,100 34,97 Z" />
+
+    <!-- Calendar card body -->
+    <path
+        android:fillColor="@color/surface_card"
+        android:strokeColor="@color/brand_teal"
+        android:strokeWidth="2.2"
+        android:pathData="M42,30 L94,30 C98,30 101,33 101,37 L101,84 C101,88 98,91 94,91 L42,91 C38,91 35,88 35,84 L35,37 C35,33 38,30 42,30 Z" />
+
+    <!-- Calendar top header bar -->
+    <path
+        android:fillColor="@color/brand_teal"
+        android:pathData="M42,30 L94,30 C98,30 101,33 101,37 L101,47 L35,47 L35,37 C35,33 38,30 42,30 Z" />
+
+    <!-- Calendar binding rings -->
+    <path
+        android:fillColor="@color/brand_teal_dark"
+        android:pathData="M50,24 L54,24 C55.1,24 56,24.9 56,26 L56,34 C56,35.1 55.1,36 54,36 L50,36 C48.9,36 48,35.1 48,34 L48,26 C48,24.9 48.9,24 50,24 Z" />
+    <path
+        android:fillColor="@color/brand_teal_dark"
+        android:pathData="M82,24 L86,24 C87.1,24 88,24.9 88,26 L88,34 C88,35.1 87.1,36 86,36 L82,36 C80.9,36 80,35.1 80,34 L80,26 C80,24.9 80.9,24 82,24 Z" />
+
+    <!-- Calendar date grid tiles -->
+    <path
+        android:fillColor="@color/surface_container_low"
+        android:pathData="M44,54 L54,54 L54,62 L44,62 Z M60,54 L70,54 L70,62 L60,62 Z M76,54 L86,54 L86,62 L76,62 Z M44,68 L54,68 L54,76 L44,76 Z M60,68 L70,68 L70,76 L60,76 Z" />
+
+    <!-- Highlighted day tile -->
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M76,68 L86,68 L86,76 L76,76 Z" />
+
+    <!-- Floating clock / check badge -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M98,64 C107.9,64 116,72.1 116,82 C116,91.9 107.9,100 98,100 C88.1,100 80,91.9 80,82 C80,72.1 88.1,64 98,64 Z" />
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M91,82 L96,87 L105,77" />
+
+    <!-- Decorative sparkles -->
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:pathData="M24,36 L26,41 L31,43 L26,45 L24,50 L22,45 L17,43 L22,41 Z" />
+    <path
+        android:fillColor="@color/accent_amber_container"
+        android:pathData="M114,26 L116,30 L120,32 L116,34 L114,38 L112,34 L108,32 L112,30 Z" />
+</vector>

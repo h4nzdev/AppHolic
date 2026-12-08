@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="96dp"
+    android:viewportWidth="140"
+    android:viewportHeight="96">
+
+    <!-- Soft backdrop -->
+    <path
+        android:fillColor="@color/surface_container_low"
+        android:pathData="M16,52 C16,26 42,12 72,14 C104,16 124,32 124,54 C124,76 102,86 70,86 C38,86 16,74 16,52 Z" />
+
+    <!-- Winding journey path -->
+    <path
+        android:strokeColor="@color/brand_teal"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M28,72 C44,72 48,54 66,54 C84,54 88,34 108,34" />
+
+    <!-- Milestone dots -->
+    <path
+        android:fillColor="@color/brand_teal_light"
+        android:strokeColor="@color/brand_teal"
+        android:strokeWidth="2"
+        android:pathData="M28,66 C31.3,66 34,68.7 34,72 C34,75.3 31.3,78 28,78 C24.7,78 22,75.3 22,72 C22,68.7 24.7,66 28,66 Z" />
+
+    <path
+        android:fillColor="@color/surface_card"
+        android:strokeColor="@color/brand_teal"
+        android:strokeWidth="2"
+        android:pathData="M66,48 C69.3,48 72,50.7 72,54 C72,57.3 69.3,60 66,60 C62.7,60 60,57.3 60,54 C60,50.7 62.7,48 66,48 Z" />
+
+    <!-- Goal star badge -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M108,22 C114.6,22 120,27.4 120,34 C120,40.6 114.6,46 108,46 C101.4,46 96,40.6 96,34 C96,27.4 101.4,22 108,22 Z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M108,27 L110,31.5 L115,32 L111.2,35.2 L112.4,40 L108,37.4 L103.6,40 L104.8,35.2 L101,32 L106,31.5 Z" />
+
+    <!-- Decorative plus -->
+    <path
+        android:strokeColor="@color/brand_teal"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M42,28 L42,36 M38,32 L46,32" />
+</vector>

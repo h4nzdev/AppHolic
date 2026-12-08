@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_canvas"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.AppHolic.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationContentDescription="@string/cd_back"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:title="Visit Receipt" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_margin"
+            android:paddingTop="8dp"
+            android:paddingEnd="@dimen/screen_margin"
+            android:paddingBottom="@dimen/space_lg">
+
+            <!-- Official Receipt Card -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.AppHolic.Card.Level1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Teal Receipt Header -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/brand_teal"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_stethoscope"
+                                app:tint="@color/white" />
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_weight="1"
+                                android:text="AppHolic Official Receipt"
+                                android:textAppearance="@style/TextAppearance.AppHolic.TitleMd"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                style="@style/Widget.AppHolic.StatusChip"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_chip_completed"
+                                android:text="PAID"
+                                android:textColor="@color/badge_completed_text" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvReceiptClinic"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:textAppearance="@style/TextAppearance.AppHolic.LabelLg"
+                            android:textColor="@color/white"
+                            tools:text="Riverside Family Clinic · Riverside · 2.4 km" />
+
+                        <TextView
+                            android:id="@+id/tvReceiptNumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textAppearance="@style/TextAppearance.AppHolic.BodySm"
+                            android:textColor="@color/brand_teal_light"
+                            tools:text="Receipt No: RCP-0001 · Completed Tue, 8 Dec · 02:40 PM" />
+                    </LinearLayout>
+
+                    <!-- Receipt Body -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <!-- Visit Details -->
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="VISIT DETAILS"
+                            android:textAppearance="@style/TextAppearance.AppHolic.LabelSm"
+                            android:textColor="@color/brand_teal" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="96dp"
+                                android:layout_height="wrap_content"
+                                android:text="Patient"
+                                android:textAppearance="@style/TextAppearance.AppHolic.BodySm" />
+
+                            <TextView
+                                android:id="@+id/tvReceiptPatient"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:textAppearance="@style/TextAppearance.AppHolic.LabelLg"
+                                tools:text="Maya Chen (PH-10001)" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="96dp"
+                                android:layout_height="wrap_content"
+                                android:text="Doctor"
+                                android:textAppearance="@style/TextAppearance.AppHolic.BodySm" />
+
+                            <TextView
+                                android:id="@+id/tvReceiptDoctor"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:textAppearance="@style/TextAppearance.AppHolic.BodyMd"
+                                android:textColor="@color/text_primary"
+                                tools:text="Dr. Aisha Rahman · General Medicine" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="96dp"
+                                android:layout_height="wrap_content"
+                                android:text="Schedule"
+                                android:textAppearance="@style/TextAppearance.AppHolic.BodySm" />
+
+                            <TextView
+                                android:id="@+id/tvReceiptSchedule"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:textAppearance="@style/TextAppearance.AppHolic.BodyMd"
+                                android:textColor="@color/text_primary"
+                                tools:text="Tue, 8 Dec 2026 at 10:30 AM" />
+                        </LinearLayout>
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginTop="16dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@color/border_slate" />
+
+                        <!-- Clinical Summary -->
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="CLINICAL SUMMARY"
+                            android:textAppearance="@style/TextAppearance.AppHolic.LabelSm"
+                            android:textColor="@color/brand_teal" />
+
+                        <TextView
+                            android:id="@+id/tvReceiptDiagnosis"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:textAppearance="@style/TextAppearance.AppHolic.BodyMd"
+                            android:textColor="@color/text_primary"
+                            tools:text="Diagnosis: Acute upper respiratory tract infection" />
+
+                        <TextView
+                            android:id="@+id/tvReceiptPrescription"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:textAppearance="@style/TextAppearance.AppHolic.BodyMd"
+                            android:textColor="@color/text_primary"
+                            android:visibility="gone"
+                            tools:text="Prescription: Paracetamol 500mg"
+                            tools:visibility="visible" />
+
+                        <TextView
+                            android:id="@+id/tvReceiptNotes"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:textAppearance="@style/TextAppearance.AppHolic.BodySm"
+                            android:visibility="gone"
+                            tools:text="Notes: Rest well and stay hydrated."
+                            tools:visibility="visible" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginTop="16dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@color/border_slate" />
+
+                        <!-- Billing Breakdown -->
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="BILLING SUMMARY"
+                            android:textAppearance="@style/TextAppearance.AppHolic.LabelSm"
+                            android:textColor="@color/brand_teal" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Consultation Fee"
+                                android:textAppearance="@style/TextAppearance.AppHolic.BodyMd"
+                                android:textColor="@color/text_primary" />
+
+                            <TextView
+                                android:id="@+id/tvReceiptConsultFee"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.AppHolic.LabelLg"
+                                tools:text="PHP 500.00" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Medication / Lab Fee"
+                                android:textAppearance="@style/TextAppearance.AppHolic.BodyMd"
+                                android:textColor="@color/text_primary" />
+
+                            <TextView
+                                android:id="@+id/tvReceiptMedFee"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.AppHolic.LabelLg"
+                                tools:text="PHP 150.00" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:background="@drawable/bg_soft_surface"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="14dp">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Total Paid"
+                                    android:textAppearance="@style/TextAppearance.AppHolic.TitleMd" />
+
+                                <TextView
+                                    android:id="@+id/tvReceiptPaymentMethod"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="2dp"
+                                    android:textAppearance="@style/TextAppearance.AppHolic.BodySm"
+                                    tools:text="Paid via Cash" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/tvReceiptTotal"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.AppHolic.HeadlineMd"
+                                android:textColor="@color/brand_teal"
+                                tools:text="PHP 650.00" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:gravity="center"
+                            android:text="Thank you for choosing AppHolic Clinic Care."
+                            android:textAppearance="@style/TextAppearance.AppHolic.BodySm" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDownloadPdf"
+                style="@style/Widget.AppHolic.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_lg"
+                android:text="@string/action_download_receipt_pdf" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

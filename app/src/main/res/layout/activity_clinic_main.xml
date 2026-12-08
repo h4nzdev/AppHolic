@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_canvas">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/clinicFragmentContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/clinicFloatingNavDock"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Floating Pill Bottom Nav (matches reference) -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/clinicFloatingNavDock"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        app:cardBackgroundColor="@color/surface_card"
+        app:cardCornerRadius="32dp"
+        app:cardElevation="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:strokeColor="@color/border_slate"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp">
+
+            <!-- Queue / Dashboard -->
+            <FrameLayout
+                android:id="@+id/tabClinicQueue"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/clinic_nav_queue"
+                android:focusable="true">
+
+                <View
+                    android:id="@+id/bgClinicQueue"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_nav_active_circle"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:id="@+id/ivClinicQueue"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_home"
+                    app:tint="@color/text_secondary" />
+            </FrameLayout>
+
+            <!-- Schedule -->
+            <FrameLayout
+                android:id="@+id/tabClinicSchedule"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/clinic_nav_schedule"
+                android:focusable="true">
+
+                <View
+                    android:id="@+id/bgClinicSchedule"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_nav_active_circle"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:id="@+id/ivClinicSchedule"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_calendar"
+                    app:tint="@color/text_secondary" />
+            </FrameLayout>
+
+            <!-- Doctors -->
+            <FrameLayout
+                android:id="@+id/tabClinicDoctors"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="Doctors"
+                android:focusable="true">
+
+                <View
+                    android:id="@+id/bgClinicDoctors"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_nav_active_circle"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:id="@+id/ivClinicDoctors"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_stethoscope"
+                    app:tint="@color/text_secondary" />
+            </FrameLayout>
+
+            <!-- Patients -->
+            <FrameLayout
+                android:id="@+id/tabClinicPatients"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/clinic_nav_patients"
+                android:focusable="true">
+
+                <View
+                    android:id="@+id/bgClinicPatients"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_nav_active_circle"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:id="@+id/ivClinicPatients"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_person"
+                    app:tint="@color/text_secondary" />
+            </FrameLayout>
+
+            <!-- Clinic Settings -->
+            <FrameLayout
+                android:id="@+id/tabClinicSettings"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/clinic_nav_settings"
+                android:focusable="true">
+
+                <View
+                    android:id="@+id/bgClinicSettings"
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_nav_active_circle"
+                    android:visibility="invisible" />
+
+                <ImageView
+                    android:id="@+id/ivClinicSettings"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_clinic_building"
+                    app:tint="@color/text_secondary" />
+            </FrameLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -8,15 +8,30 @@ public class DoctorClinic {
     private final String clinicName;
     private final String location;
     private final int avatarColor;
+    private double serviceFee;
 
     public DoctorClinic(int id, String doctorName, String specialty, String clinicName,
                         String location, int avatarColor) {
+        this(id, doctorName, specialty, clinicName, location, avatarColor, 500.0);
+    }
+
+    public DoctorClinic(int id, String doctorName, String specialty, String clinicName,
+                        String location, int avatarColor, double serviceFee) {
         this.id = id;
         this.doctorName = doctorName;
         this.specialty = specialty;
         this.clinicName = clinicName;
         this.location = location;
         this.avatarColor = avatarColor;
+        this.serviceFee = Math.max(0.0, serviceFee);
+    }
+
+    public double getServiceFee() {
+        return serviceFee;
+    }
+
+    public void setServiceFee(double serviceFee) {
+        this.serviceFee = Math.max(0.0, serviceFee);
     }
 
     public int getId() {
